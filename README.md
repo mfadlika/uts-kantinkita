@@ -25,3 +25,12 @@ Pencatatan pesanan dan pembayaran secara manual dapat menyebabkan antrean, kesal
 - `docs/acceptance-criteria.md` — kriteria penerimaan untuk Issue terpilih.
 
 Dokumentasi ini menjelaskan kebutuhan rilis pertama dan tidak menyertakan kredensial atau data pribadi.
+
+## Cara menggunakan repositori
+
+1. Buka berkas `docs/` untuk membaca visi, ruang lingkup, profil pengguna, kebutuhan, user story, dan kriteria penerimaan.
+2. Buka tab **Issues** pada repositori GitHub untuk meninjau kebutuhan, prioritas, dan status pekerjaan.
+3. Untuk menyalin repositori ke komputer, jalankan `git clone https://github.com/PEMILIK/uts-kantinkita.git` setelah mengganti `PEMILIK` dengan nama akun pemilik repositori.
+4. Jalankan `git status` sebelum melakukan perubahan dan buat commit terpisah dengan pesan yang menjelaskan perubahan.
+
+Repositori ini berisi dokumentasi kebutuhan; belum ada aplikasi yang dapat dijalankan.
