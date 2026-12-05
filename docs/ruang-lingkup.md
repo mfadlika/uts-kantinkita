@@ -9,7 +9,7 @@
 
 ## Di luar lingkup
 
-- Integrasi pembayaran otomatis dengan penyedia dompet digital atau bank.
+- Integrasi pembayaran otomatis dengan penyedia dompet digital atau bank. **Alasan:** integrasi memerlukan kerja sama penyedia, pengelolaan kredensial, dan pengujian rekonsiliasi pembayaran; rilis pertama membatasi pembayaran pada pencatatan metode secara manual.
 - Pengantaran pesanan ke lokasi mahasiswa di luar area pengambilan kantin.
 
 ## Batas rilis
