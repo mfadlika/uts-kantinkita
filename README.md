@@ -30,7 +30,7 @@ Dokumentasi ini menjelaskan kebutuhan rilis pertama dan tidak menyertakan kreden
 
 1. Buka berkas `docs/` untuk membaca visi, ruang lingkup, profil pengguna, kebutuhan, user story, dan kriteria penerimaan.
 2. Buka tab **Issues** pada repositori GitHub untuk meninjau kebutuhan, prioritas, dan status pekerjaan.
-3. Untuk menyalin repositori ke komputer, jalankan `git clone https://github.com/PEMILIK/uts-kantinkita.git` setelah mengganti `PEMILIK` dengan nama akun pemilik repositori.
+3. Untuk menyalin repositori ke komputer, jalankan `git clone https://github.com/mfadlika/uts-kantinkita.git`.
 4. Jalankan `git status` sebelum melakukan perubahan dan buat commit terpisah dengan pesan yang menjelaskan perubahan.
 
 Repositori ini berisi dokumentasi kebutuhan; belum ada aplikasi yang dapat dijalankan.
